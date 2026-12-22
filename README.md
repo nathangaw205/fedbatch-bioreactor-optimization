@@ -46,10 +46,10 @@ Main parameter values: mu_max = 0.5 1/h, Ks = 0.1 g/L, Ki = 50 g/L, Ko = 0.2 mg/
 
 Gain of the optimized feed: +165% over the best constant feed and +47% over the best exponential feed. The optimized run used 1.83 L of the 5 L free volume.
 
-![Main results](fig1_fedbatch_optimization.png)
-![Dissolved oxygen](fig2_oxygen.png)
-![Sensitivity](fig3_sensitivity.png)
-
+![Main results](Figure_1%20biofed%20reactor%20final.png)
+![Dissolved oxygen](Figure_2%20biofedreactor%20final.png)
+![Sensitivity](Figure_3%20biofedreactor%20final.png)
+![DOmin trade-off](Figure_4%20biofed%20reactor%20final.png)
 ### Yield vs. oxygen limit
 
 The optimization was repeated for several minimum-DO limits (glucose still capped at 20 g/L):
